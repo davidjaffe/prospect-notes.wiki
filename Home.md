@@ -22,3 +22,8 @@ How I added to phase 1 R&D proposal
 `Total 4 (delta 1), reused 0 (delta 0)`    
 `To https://github.com/PROSPECT-collaboration/Phase1_RandD_Proposal.git`   
    `26b6bc2..2377cf3  master -> master`   
+
+How I contributed to PROSPECTphysics
+
+in `/Users/djaffe/Documents/PROSPECT/work/GIT`
+`$ git clone https://github.com/PROSPECT-collaboration/PROSPECTphysics.git`
